@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── CSS Variables ─────────────────────────────────────────── */
+:root {
+  --navy: #1a2e4f;
+  --green: #1b5e20;
+  --green-light: #2e7d32;
+  --gold: #f9a825;
+  --cream: #faf7f0;
+  --white: #ffffff;
+}
+
+/* ─── Base ───────────────────────────────────────────────────── */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--cream);
+  color: var(--navy);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Stamp Badge ────────────────────────────────────────────── */
+.stamp-badge {
+  border-radius: 50%;
+  border: 3px solid var(--gold);
+  outline: 2px dashed var(--gold);
+  outline-offset: 4px;
+  background: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 12px;
+  position: relative;
+}
+
+/* ─── Hero grain overlay ─────────────────────────────────────── */
+.hero-grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+  opacity: 0.15;
+}
+
+/* ─── Product Card ───────────────────────────────────────────── */
+.product-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 32px rgba(26,46,79,0.16);
+}
+
+/* ─── Cart badge pulse ───────────────────────────────────────── */
+.cart-badge {
+  animation: pulse-badge 0.4s ease-out;
+}
+@keyframes pulse-badge {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.35); }
+  100% { transform: scale(1); }
+}
+
+/* ─── Category pill active ───────────────────────────────────── */
+.cat-pill {
+  transition: all 0.2s ease;
+}
+.cat-pill:hover { filter: brightness(1.1); }
+
+/* ─── Scrollbar ──────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--navy); border-radius: 3px; }
