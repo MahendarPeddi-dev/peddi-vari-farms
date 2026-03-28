@@ -1,0 +1,176 @@
+export const PRODUCTS = [
+  {
+    id: 1,
+    name: "Country Eggs",
+    telugu: "నాటు గుడ్లు",
+    price: 120,
+    unit: "per dozen",
+    category: "Eggs",
+    badge: "Free Range",
+    img: "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=400&q=80",
+    desc: "Farm-fresh country eggs, rich in nutrients",
+  },
+  {
+    id: 2,
+    name: "Duck Eggs",
+    telugu: "బాతు గుడ్లు",
+    price: 150,
+    unit: "per dozen",
+    category: "Eggs",
+    badge: "Organic",
+    img: "https://images.unsplash.com/photo-1569288063643-5d29ad53df98?w=400&q=80",
+    desc: "Nutritious duck eggs from our farm ponds",
+  },
+  {
+    id: 3,
+    name: "Fresh Tomatoes",
+    telugu: "తాజా టమాటాలు",
+    price: 40,
+    unit: "per kg",
+    category: "Vegetables",
+    badge: "Today's Harvest",
+    img: "https://images.unsplash.com/photo-1546470427-e26264be0b0d?w=400&q=80",
+    desc: "Vine-ripened tomatoes, zero pesticides",
+  },
+  {
+    id: 4,
+    name: "Green Chillies",
+    telugu: "పచ్చి మిర్చి",
+    price: 30,
+    unit: "per 250g",
+    category: "Spices",
+    badge: "Organic",
+    img: "https://images.unsplash.com/photo-1588252303782-cb80119abd6d?w=400&q=80",
+    desc: "Fiery farm-fresh green chillies",
+  },
+  {
+    id: 5,
+    name: "Country Chicken",
+    telugu: "నాటు కోడి",
+    price: 450,
+    unit: "per kg",
+    category: "Poultry",
+    badge: "Free Range",
+    img: "https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=400&q=80",
+    desc: "Free-range country chicken, raised naturally",
+  },
+  {
+    id: 6,
+    name: "Toor Dal",
+    telugu: "కందిపప్పు",
+    price: 120,
+    unit: "per kg",
+    category: "Vegetables",
+    badge: "Farm Fresh",
+    img: "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=400&q=80",
+    desc: "Sun-dried organic toor dal from our fields",
+  },
+  {
+    id: 7,
+    name: "Drumsticks",
+    telugu: "మునగకాయలు",
+    price: 60,
+    unit: "per bundle",
+    category: "Vegetables",
+    badge: "Seasonal",
+    img: "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=400&q=80",
+    desc: "Fresh drumsticks packed with nutrients",
+  },
+  {
+    id: 8,
+    name: "Raw Mango",
+    telugu: "పచ్చి మామిడి",
+    price: 80,
+    unit: "per kg",
+    category: "Fruits",
+    badge: "Seasonal",
+    img: "https://images.unsplash.com/photo-1553279768-865429fa0078?w=400&q=80",
+    desc: "Tangy farm-picked raw mangoes",
+  },
+  {
+    id: 9,
+    name: "Goat Meat",
+    telugu: "మేక మాంసం",
+    price: 700,
+    unit: "per kg",
+    category: "Meat",
+    badge: "Farm Raised",
+    img: "https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=400&q=80",
+    desc: "Tender goat meat, naturally raised",
+  },
+];
+
+export const CATEGORIES = ["All", "Vegetables", "Fruits", "Eggs", "Poultry", "Meat", "Spices"];
+
+export const CAT_ICONS = {
+  All: "🌾",
+  Vegetables: "🥬",
+  Fruits: "🍎",
+  Eggs: "🥚",
+  Poultry: "🐓",
+  Meat: "🥩",
+  Spices: "🌶️",
+};
+
+export const PROMISES = [
+  {
+    icon: "🌿",
+    title: "100% Organic",
+    telugu: "సంపూర్ణ సేంద్రీయ",
+    desc: "Zero chemicals, pesticides or artificial fertilisers. Pure as nature intended.",
+  },
+  {
+    icon: "🚜",
+    title: "Direct from Farm",
+    telugu: "నేరుగా పొలం నుండి",
+    desc: "No middlemen, no cold storage. Freshly picked and delivered same day.",
+  },
+  {
+    icon: "📦",
+    title: "Daily Fresh Stock",
+    telugu: "రోజువారీ తాజా",
+    desc: "We harvest every morning so you always get the most nutritious produce.",
+  },
+  {
+    icon: "💬",
+    title: "WhatsApp Ordering",
+    telugu: "వాట్సాప్ ద్వారా",
+    desc: "Simple, instant ordering via WhatsApp. Just tap, confirm and we deliver!",
+  },
+  {
+    icon: "🏠",
+    title: "Village Community",
+    telugu: "గ్రామ సమాజం",
+    desc: "Supporting three generations of farming families in Telangana.",
+  },
+  {
+    icon: "🚵",
+    title: "Free Delivery",
+    telugu: "ఉచిత డెలివరీ",
+    desc: "Free delivery within 10km radius. Order before 9 AM for same-day.",
+  },
+];
+
+export const TESTIMONIALS = [
+  {
+    name: "Ravi Kumar",
+    village: "Nalgonda",
+    stars: 5,
+    quote:
+      "Best eggs I've ever tasted! So fresh and rich. My children love the natu gudlu.",
+  },
+  {
+    name: "Sunitha Reddy",
+    village: "Hyderabad",
+    stars: 5,
+    quote:
+      "Ordering via WhatsApp is so easy. The vegetables arrive the same morning they're harvested!",
+  },
+  {
+    name: "Venkat Rao",
+    village: "Suryapet",
+    stars: 5,
+    quote:
+      "The country chicken is incomparable. You can truly taste the difference from farm-raised poultry.",
+  },
+];
